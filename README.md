@@ -1,27 +1,27 @@
 # TWOTORO Tweaks
 
-Application Windows 10/11 de surveillance et d'optimisation pour PC de jeu.
+Monitoring and optimization app for Windows 10/11 gaming PCs.
 
-## Fonctionnalités
+## Features
 
-- Suivi en direct des températures, de la charge et de la mémoire vidéo
-- Mini-moniteur affichable par-dessus les jeux
-- Vérification des mises à jour du pilote graphique, du BIOS et des logiciels, sans installation automatique
-- Réglages Windows expliqués et sourcés, avec le gain à en attendre
-- Mesure des FPS avant et après un changement
-- Récapitulatif de chaque partie : durée, températures, facteur limitant les FPS
+- Live tracking of temperatures, load and video memory
+- Mini monitor that stays on top of your games, with FPS and ping
+- Update checks for the graphics driver, BIOS and software, with no automatic installation
+- Windows settings explained and sourced, with the gain you can expect
+- Summary of each gaming session: duration, temperatures, what limits your FPS
+- Available in 15 languages
 
-## Sécurité
+## Safety
 
-- Chaque modification est présentée puis confirmée avant d'être appliquée
-- Un point de restauration Windows est créé avant toute modification
-- Le bouton « Tout restaurer » de la page Tweaks annule les changements
-- Les jeux et les anti-triche ne sont pas modifiés
+- Every change is shown to you and confirmed before it is applied
+- A Windows restore point is created before any change
+- The "Restore all" button on the Tweaks page undoes the changes
+- Games and anti-cheat software are never modified
 
 ## Installation
 
-Téléchargez la dernière version depuis les [Releases](../../releases), puis lancez le fichier.
+Download the latest version from the [Releases](../../releases) page, then run the file.
 
-## Signaler un bug
+## Reporting a bug
 
-Ouvrez une [issue](../../issues) en indiquant votre version de Windows, la version de l'application et le problème rencontré.
+Open an [issue](../../issues) with your Windows version, the app version and the problem you ran into.
